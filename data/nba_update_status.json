@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-05T19:29:27.398309+00:00",
+  "generated_at": "2026-12-06T19:28:59.522333+00:00",
   "source": "ESPN site public scoreboard and summary (unofficial)",
-  "games": 326,
+  "games": 328,
   "new_games": 2,
-  "completed_events_found": 324,
-  "days_checked": 45,
+  "completed_events_found": 326,
+  "days_checked": 46,
   "errors": [],
   "error_count": 0,
   "possessions": "estimated: FGA - OREB + TO + 0.44*FTA",
-  "last_game_date": "2026-12-05"
+  "last_game_date": "2026-12-06"
 }
